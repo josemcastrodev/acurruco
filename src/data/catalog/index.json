@@ -3,12 +3,12 @@
   "slug": "sillas-de-coche",
   "title": "Sillas de coche",
   "group": "coche",
-  "count": 576,
+  "count": 583,
   "min": 51.95,
   "brands": [
    [
     "Lorelli",
-    104
+    103
    ],
    [
     "Chipolino",
@@ -16,11 +16,11 @@
    ],
    [
     "Kikka Boo",
-    69
+    68
    ],
    [
     "Kinderkraft",
-    47
+    45
    ],
    [
     "Babygo",
@@ -35,6 +35,10 @@
     25
    ],
    [
+    "Bébé Confort",
+    23
+   ],
+   [
     "Moni",
     23
    ],
@@ -43,20 +47,16 @@
     22
    ],
    [
-    "Bébé Confort",
-    19
-   ],
-   [
     "Babyauto",
     16
    ],
    [
-    "Chicco",
-    8
+    "Lionelo",
+    14
    ],
    [
-    "Lionelo",
-    7
+    "Chicco",
+    8
    ],
    [
     "Momi",
@@ -151,15 +151,15 @@
     2
    ],
    [
-    "Apramo",
-    1
-   ],
-   [
     "Bebé Due",
     1
    ],
    [
     "False",
+    1
+   ],
+   [
+    "Maxi-Cosi",
     1
    ],
    [
@@ -182,23 +182,23 @@
   "tags": [
    [
     "i-Size (R129)",
-    436
+    443
    ],
    [
     "Evolutiva desde nacimiento (40–105/150 cm)",
-    296
+    302
    ],
    [
     "Isofix",
-    234
+    232
    ],
    [
     "De 76/100 a 150 cm (3 a 12 años)",
-    197
+    195
    ],
    [
     "Giratoria",
-    156
+    157
    ],
    [
     "Portabebés (40–87 cm)",
@@ -214,8 +214,8 @@
   "slug": "accesorios-coche",
   "title": "Accesorios para el coche",
   "group": "coche",
-  "count": 18,
-  "min": 61.87,
+  "count": 17,
+  "min": 61.59,
   "brands": [
    [
     "Kikka Boo",
@@ -246,10 +246,6 @@
     1
    ],
    [
-    "Guess",
-    1
-   ],
-   [
     "Lorelli",
     1
    ],
@@ -264,8 +260,8 @@
   "slug": "carritos",
   "title": "Carritos de bebé",
   "group": "paseo",
-  "count": 421,
-  "min": 61.3,
+  "count": 431,
+  "min": 62.83,
   "brands": [
    [
     "Chipolino",
@@ -304,16 +300,16 @@
     17
    ],
    [
+    "Bébé Confort",
+    15
+   ],
+   [
     "Momi",
     15
    ],
    [
     "Cangaroo",
     14
-   ],
-   [
-    "Bébé Confort",
-    13
    ],
    [
     "Asalvo",
@@ -328,8 +324,12 @@
     8
    ],
    [
+    "Lionelo",
+    8
+   ],
+   [
     "Chicco",
-    6
+    7
    ],
    [
     "Coccolle",
@@ -364,10 +364,6 @@
     3
    ],
    [
-    "Belecoo",
-    2
-   ],
-   [
     "Carrello",
     2
    ],
@@ -388,6 +384,10 @@
     1
    ],
    [
+    "Belecoo",
+    1
+   ],
+   [
     "Buf Boof",
     1
    ],
@@ -400,11 +400,11 @@
     1
    ],
    [
-    "Jané",
+    "Hauck",
     1
    ],
    [
-    "Lionelo",
+    "Jané",
     1
    ],
    [
@@ -435,7 +435,7 @@
   "tags": [
    [
     "Trío (3 piezas)",
-    153
+    158
    ],
    [
     "Dúo (2 piezas)",
@@ -443,7 +443,7 @@
    ],
    [
     "Gemelar",
-    29
+    30
    ],
    [
     "Compacta",
@@ -455,7 +455,7 @@
   "slug": "sillas-de-paseo",
   "title": "Sillas de paseo",
   "group": "paseo",
-  "count": 215,
+  "count": 220,
   "min": 54.99,
   "brands": [
    [
@@ -464,31 +464,31 @@
    ],
    [
     "Lorelli",
-    31
+    30
    ],
    [
     "Chipolino",
-    29
+    28
    ],
    [
     "Kinderkraft",
     21
    ],
    [
+    "Chicco",
+    20
+   ],
+   [
     "Kikka Boo",
     19
    ],
    [
-    "Chicco",
-    18
-   ],
-   [
     "Hauck",
-    8
+    12
    ],
    [
     "Kidnort",
-    8
+    9
    ],
    [
     "Moni",
@@ -594,8 +594,8 @@
   "slug": "accesorios-paseo",
   "title": "Accesorios de paseo",
   "group": "paseo",
-  "count": 176,
-  "min": 50.24,
+  "count": 175,
+  "min": 50.09,
   "brands": [
    [
     "Babyline",
@@ -607,7 +607,7 @@
    ],
    [
     "Petite&mars",
-    11
+    10
    ],
    [
     "Vidaxl",
@@ -616,10 +616,6 @@
    [
     "Chipolino",
     8
-   ],
-   [
-    "Nora Baby Bags",
-    6
    ],
    [
     "Babygo",
@@ -631,6 +627,10 @@
    ],
    [
     "Momi",
+    5
+   ],
+   [
+    "Nora Baby Bags",
     5
    ],
    [
@@ -698,10 +698,6 @@
     2
    ],
    [
-    "5420007150556",
-    1
-   ],
-   [
     "Albero Mío",
     1
    ],
@@ -726,7 +722,15 @@
     1
    ],
    [
+    "Bebe-jou",
+    1
+   ],
+   [
     "Bumbo",
+    1
+   ],
+   [
+    "Béaba",
     1
    ],
    [
@@ -804,7 +808,7 @@
   "slug": "portabebes",
   "title": "Portabebés y mochilas",
   "group": "paseo",
-  "count": 66,
+  "count": 69,
   "min": 52.32,
   "brands": [
    [
@@ -840,11 +844,19 @@
     2
    ],
    [
+    "Minimonkey",
+    2
+   ],
+   [
+    "Amazonas",
+    1
+   ],
+   [
     "Bébé Confort",
     1
    ],
    [
-    "Minimonkey",
+    "Lionelo",
     1
    ],
    [
@@ -862,12 +874,12 @@
   "slug": "cunas",
   "title": "Cunas y minicunas",
   "group": "dormir",
-  "count": 550,
+  "count": 549,
   "min": 50.55,
   "brands": [
    [
     "Roba",
-    71
+    72
    ],
    [
     "Kikka Boo",
@@ -890,10 +902,6 @@
     21
    ],
    [
-    "Cool-dreams",
-    21
-   ],
-   [
     "Asalvo",
     20
    ],
@@ -907,18 +915,22 @@
    ],
    [
     "Kinderkraft",
-    16
+    17
    ],
    [
     "Interbaby",
     15
    ],
    [
-    "Cangaroo",
-    11
+    "Cool-dreams",
+    14
    ],
    [
     "Chicco",
+    12
+   ],
+   [
+    "Cangaroo",
     11
    ],
    [
@@ -962,15 +974,15 @@
     5
    ],
    [
+    "Lionelo",
+    5
+   ],
+   [
     "Babyline",
     3
    ],
    [
     "Carrello",
-    3
-   ],
-   [
-    "Lionelo",
     3
    ],
    [
@@ -1023,6 +1035,10 @@
    ],
    [
     "Baby Clic",
+    1
+   ],
+   [
+    "Baby Price",
     1
    ],
    [
@@ -1085,19 +1101,19 @@
   "tags": [
    [
     "De viaje",
-    216
+    217
    ],
    [
     "Colecho",
-    138
+    133
    ],
    [
     "Madera",
-    69
+    70
    ],
    [
     "Evolutiva",
-    64
+    65
    ],
    [
     "Minicuna",
@@ -1109,7 +1125,7 @@
   "slug": "colchones",
   "title": "Colchones y almohadas",
   "group": "dormir",
-  "count": 1509,
+  "count": 1507,
   "min": 50.92,
   "brands": [
    [
@@ -1122,7 +1138,7 @@
    ],
    [
     "Cool-dreams",
-    38
+    34
    ],
    [
     "Roba",
@@ -1153,12 +1169,12 @@
     10
    ],
    [
-    "Interbaby",
+    "Kikka Boo",
     9
    ],
    [
-    "Kikka Boo",
-    9
+    "Interbaby",
+    8
    ],
    [
     "My Baby Mattress",
@@ -1173,6 +1189,10 @@
     5
    ],
    [
+    "Campanilla",
+    5
+   ],
+   [
     "Comfort Sleep",
     5
    ],
@@ -1181,11 +1201,11 @@
     5
    ],
    [
-    "At4",
-    4
+    "Webaby",
+    5
    ],
    [
-    "Campanilla",
+    "At4",
     4
    ],
    [
@@ -1214,10 +1234,6 @@
    ],
    [
     "Naturalia",
-    3
-   ],
-   [
-    "Webaby",
     3
    ],
    [
@@ -1327,7 +1343,7 @@
   "slug": "ropa-de-cuna",
   "title": "Ropa de cuna",
   "group": "dormir",
-  "count": 83,
+  "count": 88,
   "min": 50.02,
   "brands": [
    [
@@ -1341,6 +1357,10 @@
    [
     "Sleepee",
     7
+   ],
+   [
+    "Roba",
+    5
    ],
    [
     "Bimbidreams",
@@ -1405,8 +1425,8 @@
   "slug": "muebles",
   "title": "Muebles y decoración",
   "group": "dormir",
-  "count": 365,
-  "min": 52.9,
+  "count": 366,
+  "min": 50.7,
   "brands": [
    [
     "Kocot Kids",
@@ -1418,7 +1438,7 @@
    ],
    [
     "Roba",
-    43
+    44
    ],
    [
     "VitaliSpa",
@@ -1430,7 +1450,7 @@
    ],
    [
     "Sweeek",
-    8
+    7
    ],
    [
     "At4",
@@ -1477,6 +1497,10 @@
     1
    ],
    [
+    "Jurababy",
+    1
+   ],
+   [
     "Kikka Boo",
     1
    ],
@@ -1507,12 +1531,12 @@
   "slug": "hamacas-y-parques",
   "title": "Hamacas y parques",
   "group": "casa",
-  "count": 364,
+  "count": 371,
   "min": 50.11,
   "brands": [
    [
     "Roba",
-    58
+    59
    ],
    [
     "Chipolino",
@@ -1544,7 +1568,11 @@
    ],
    [
     "Ingenuity",
-    14
+    13
+   ],
+   [
+    "Chicco",
+    10
    ],
    [
     "Scalpers",
@@ -1555,16 +1583,16 @@
     9
    ],
    [
+    "Kidnort",
+    9
+   ],
+   [
     "Cangaroo",
     8
    ],
    [
-    "Kidnort",
+    "Lionelo",
     8
-   ],
-   [
-    "Chicco",
-    7
    ],
    [
     "Vidaxl",
@@ -1595,15 +1623,11 @@
     5
    ],
    [
-    "Bright Starts",
-    5
-   ],
-   [
     "Hogar Arte",
     5
    ],
    [
-    "Lionelo",
+    "Bright Starts",
     4
    ],
    [
@@ -1616,10 +1640,6 @@
    ],
    [
     "Babyline",
-    2
-   ],
-   [
-    "Béaba",
     2
    ],
    [
@@ -1644,6 +1664,10 @@
    ],
    [
     "Baby Einstein",
+    1
+   ],
+   [
+    "Béaba",
     1
    ],
    [
@@ -1683,6 +1707,10 @@
     1
    ],
    [
+    "Tiny Love",
+    1
+   ],
+   [
     "Trelines",
     1
    ],
@@ -1701,8 +1729,8 @@
   "slug": "tronas",
   "title": "Tronas",
   "group": "comer",
-  "count": 320,
-  "min": 51.09,
+  "count": 323,
+  "min": 50.36,
   "brands": [
    [
     "Lorelli",
@@ -1710,7 +1738,7 @@
    ],
    [
     "Roba",
-    35
+    34
    ],
    [
     "Kikka Boo",
@@ -1722,7 +1750,7 @@
    ],
    [
     "Kinderkraft",
-    19
+    18
    ],
    [
     "Moni",
@@ -1733,15 +1761,15 @@
     16
    ],
    [
+    "Chicco",
+    14
+   ],
+   [
     "Asalvo",
     13
    ],
    [
     "Bébé Confort",
-    13
-   ],
-   [
-    "Chicco",
     13
    ],
    [
@@ -1777,15 +1805,23 @@
     3
    ],
    [
+    "Lionelo",
+    3
+   ],
+   [
     "Safetots",
     3
    ],
    [
-    "Childhome",
-    2
+    "Thermobaby",
+    3
    ],
    [
     "False",
+    2
+   ],
+   [
+    "Hauck",
     2
    ],
    [
@@ -1813,10 +1849,6 @@
     2
    ],
    [
-    "Thermobaby",
-    2
-   ],
-   [
     "Toral",
     2
    ],
@@ -1834,6 +1866,10 @@
    ],
    [
     "Bo Jungle",
+    1
+   ],
+   [
+    "Childhome",
     1
    ],
    [
@@ -1866,10 +1902,6 @@
    ],
    [
     "Joie",
-    1
-   ],
-   [
-    "Lionelo",
     1
    ],
    [
@@ -2009,16 +2041,20 @@
   "slug": "seguridad",
   "title": "Seguridad en casa",
   "group": "casa",
-  "count": 123,
-  "min": 50.06,
+  "count": 136,
+  "min": 51.96,
   "brands": [
    [
     "Safetots",
-    36
+    37
    ],
    [
     "Bettacare",
     25
+   ],
+   [
+    "Roba",
+    12
    ],
    [
     "Essenza",
@@ -2041,15 +2077,19 @@
     3
    ],
    [
+    "Lionelo",
+    3
+   ],
+   [
     "Olmitos",
     3
    ],
    [
-    "Roba",
+    "Scoot And Ride",
     3
    ],
    [
-    "Scoot And Ride",
+    "Tekmaquinas",
     3
    ],
    [
@@ -2074,10 +2114,6 @@
    ],
    [
     "Onna",
-    2
-   ],
-   [
-    "Tekmaquinas",
     2
    ],
    [
@@ -2121,10 +2157,6 @@
     1
    ],
    [
-    "Lionelo",
-    1
-   ],
-   [
     "Mobo",
     1
    ],
@@ -2148,7 +2180,7 @@
   "title": "Vigilabebés",
   "group": "casa",
   "count": 68,
-  "min": 51.43,
+  "min": 51.77,
   "brands": [
    [
     "Motorola",
@@ -2184,10 +2216,6 @@
    ],
    [
     "Philips",
-    2
-   ],
-   [
-    "Saro",
     2
    ],
    [
@@ -2231,7 +2259,15 @@
     1
    ],
    [
+    "Saro",
+    1
+   ],
+   [
     "Telefunken.",
+    1
+   ],
+   [
+    "Tigex",
     1
    ],
    [
@@ -2245,12 +2281,12 @@
   "slug": "juguetes",
   "title": "Juguetes para bebés",
   "group": "jugar",
-  "count": 177,
+  "count": 197,
   "min": 50.0,
   "brands": [
    [
     "Milly Mally",
-    18
+    21
    ],
    [
     "Joyz",
@@ -2277,7 +2313,15 @@
     4
    ],
    [
+    "Hape",
+    4
+   ],
+   [
     "Janod",
+    4
+   ],
+   [
+    "Lilliputiens",
     4
    ],
    [
@@ -2285,11 +2329,15 @@
     4
    ],
    [
+    "Rastar",
+    4
+   ],
+   [
     "Babygo",
     3
    ],
    [
-    "Berjuan",
+    "Chicco",
     3
    ],
    [
@@ -2298,10 +2346,6 @@
    ],
    [
     "Kinderkraft",
-    3
-   ],
-   [
-    "Lilliputiens",
     3
    ],
    [
@@ -2317,15 +2361,31 @@
     3
    ],
    [
-    "Rastar",
+    "Reig",
     3
    ],
    [
-    "Chicco",
+    "Stitch",
+    3
+   ],
+   [
+    "Bright Starts",
+    2
+   ],
+   [
+    "Clementoni",
+    2
+   ],
+   [
+    "Hasbro",
     2
    ],
    [
     "Infantino",
+    2
+   ],
+   [
+    "Jamara",
     2
    ],
    [
@@ -2341,6 +2401,10 @@
     2
    ],
    [
+    "Mobiclinic",
+    2
+   ],
+   [
     "Mpl Power Elektro",
     2
    ],
@@ -2353,11 +2417,19 @@
     2
    ],
    [
+    "Playgro",
+    2
+   ],
+   [
     "Sophie la Girafe",
     2
    ],
    [
     "Tineo",
+    2
+   ],
+   [
+    "Tommee Tippee",
     2
    ],
    [
@@ -2393,14 +2465,6 @@
     1
    ],
    [
-    "Bright Starts",
-    1
-   ],
-   [
-    "Clementoni",
-    1
-   ],
-   [
     "Doudou et Compagnie",
     1
    ],
@@ -2417,19 +2481,11 @@
     1
    ],
    [
-    "Hasbro",
-    1
-   ],
-   [
     "Hypermotion",
     1
    ],
    [
     "Ingenuity",
-    1
-   ],
-   [
-    "Jamara",
     1
    ],
    [
@@ -2457,19 +2513,11 @@
     1
    ],
    [
-    "Mobiclinic",
+    "Munchkin",
     1
    ],
    [
     "Ociotrends",
-    1
-   ],
-   [
-    "Particula",
-    1
-   ],
-   [
-    "Playgro",
     1
    ],
    [
@@ -2482,10 +2530,6 @@
    ],
    [
     "Step 2",
-    1
-   ],
-   [
-    "Stitch",
     1
    ],
    [
@@ -2507,7 +2551,7 @@
   "slug": "baneras-y-cambiadores",
   "title": "Bañeras y cambiadores",
   "group": "cuidado",
-  "count": 109,
+  "count": 116,
   "min": 50.99,
   "brands": [
    [
@@ -2520,7 +2564,7 @@
    ],
    [
     "Kikka Boo",
-    7
+    10
    ],
    [
     "Baninni",
@@ -2531,16 +2575,16 @@
     5
    ],
    [
-    "Keeeper",
-    5
-   ],
-   [
     "Luma",
     5
    ],
    [
     "Plastimyr",
     5
+   ],
+   [
+    "Bathby",
+    4
    ],
    [
     "Cam",
@@ -2555,7 +2599,15 @@
     3
    ],
    [
+    "Keeeper",
+    3
+   ],
+   [
     "Ricokids",
+    3
+   ],
+   [
+    "Twistshake",
     3
    ],
    [
@@ -2564,10 +2616,6 @@
    ],
    [
     "Asalvo",
-    2
-   ],
-   [
-    "Bathby",
     2
    ],
    [
@@ -2600,6 +2648,10 @@
    ],
    [
     "Bebedue",
+    1
+   ],
+   [
+    "Bebejou",
     1
    ],
    [
@@ -2665,9 +2717,13 @@
   "slug": "bano",
   "title": "Accesorios de baño",
   "group": "cuidado",
-  "count": 38,
-  "min": 50.72,
+  "count": 41,
+  "min": 50.16,
   "brands": [
+   [
+    "Tommee Tippee",
+    5
+   ],
    [
     "Lilliputiens",
     3
@@ -2682,10 +2738,6 @@
    ],
    [
     "Tega",
-    2
-   ],
-   [
-    "Tommee Tippee",
     2
    ],
    [
@@ -2730,6 +2782,10 @@
    ],
    [
     "Innogio",
+    1
+   ],
+   [
+    "Keeeper",
     1
    ],
    [
@@ -2791,10 +2847,6 @@
    [
     "Suavinex",
     1
-   ],
-   [
-    "Vtech",
-    1
    ]
   ],
   "tags": []
@@ -2803,7 +2855,7 @@
   "slug": "cuidado",
   "title": "Cremas e higiene",
   "group": "cuidado",
-  "count": 78,
+  "count": 80,
   "min": 1.05,
   "brands": [
    [
@@ -2827,6 +2879,10 @@
     4
    ],
    [
+    "Blemil",
+    3
+   ],
+   [
     "Chicco",
     3
    ],
@@ -2841,10 +2897,6 @@
    [
     "Nenuco",
     3
-   ],
-   [
-    "Blemil",
-    2
    ],
    [
     "Carrefour",
@@ -2872,6 +2924,10 @@
    ],
    [
     "Sensilis",
+    2
+   ],
+   [
+    "Vetonek",
     2
    ],
    [
@@ -2953,10 +3009,6 @@
    [
     "Urgo",
     1
-   ],
-   [
-    "Vetonek",
-    1
    ]
   ],
   "tags": []
@@ -2965,12 +3017,12 @@
   "slug": "panales",
   "title": "Pañales",
   "group": "cuidado",
-  "count": 68,
+  "count": 70,
   "min": 4.99,
   "brands": [
    [
     "Dodot",
-    41
+    43
    ],
    [
     "Carrefour Baby",
@@ -2992,11 +3044,11 @@
    ],
    [
     "Talla 4",
-    13
+    14
    ],
    [
     "Talla 3",
-    10
+    11
    ],
    [
     "Talla 6",
@@ -3152,7 +3204,7 @@
   "slug": "embarazo",
   "title": "Embarazo y posparto",
   "group": "comer",
-  "count": 73,
+  "count": 76,
   "min": 50.0,
   "brands": [
    [
@@ -3204,10 +3256,6 @@
     2
    ],
    [
-    "Genérico",
-    2
-   ],
-   [
     "Little Bot",
     2
    ],
@@ -3244,6 +3292,14 @@
     1
    ],
    [
+    "Belecoo",
+    1
+   ],
+   [
+    "Childhome",
+    1
+   ],
+   [
     "Doomoo",
     1
    ],
@@ -3252,11 +3308,23 @@
     1
    ],
    [
+    "Genérico",
+    1
+   ],
+   [
     "Interbaby",
     1
    ],
    [
+    "Karactermania",
+    1
+   ],
+   [
     "Kinderkraft",
+    1
+   ],
+   [
+    "Love To Dream",
     1
    ],
    [
@@ -3388,7 +3456,7 @@
   "slug": "biberones-y-menaje",
   "title": "Biberones, chupetes y menaje",
   "group": "comer",
-  "count": 77,
+  "count": 73,
   "min": 7.69,
   "brands": [
    [
@@ -3397,7 +3465,7 @@
    ],
    [
     "Genérico",
-    6
+    7
    ],
    [
     "Philips Avent",
@@ -3420,10 +3488,6 @@
     4
    ],
    [
-    "Wanderlust Deco",
-    4
-   ],
-   [
     "Béaba",
     2
    ],
@@ -3434,10 +3498,6 @@
    [
     "Nuvita",
     2
-   ],
-   [
-    "3 Sprouts",
-    1
    ],
    [
     "Amefa",
@@ -3472,15 +3532,15 @@
     1
    ],
    [
+    "Maestro",
+    1
+   ],
+   [
     "Miniland",
     1
    ],
    [
     "Nattou",
-    1
-   ],
-   [
-    "Rotpunkt",
     1
    ],
    [
@@ -3543,7 +3603,7 @@
    ],
    [
     "Blemil",
-    7
+    6
    ],
    [
     "Puleva",
@@ -3554,6 +3614,10 @@
     6
    ],
    [
+    "Nativa",
+    5
+   ],
+   [
     "Natube",
     5
    ],
@@ -3562,20 +3626,16 @@
     4
    ],
    [
+    "Enfamil",
+    4
+   ],
+   [
     "Gerber",
     4
    ],
    [
-    "Nativa",
-    4
-   ],
-   [
-    "Enfamil",
-    3
-   ],
-   [
     "Damira",
-    2
+    1
    ],
    [
     "Gogo Squeez",
